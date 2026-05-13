@@ -1,0 +1,87 @@
+# README.md
+# 卒論プロジェクト  
+## RNNを用いた Hodgkin–Huxley 神経細胞モデルの代理モデル構築によるシミュレーション高速化
+
+---
+
+# 1. 研究概要
+本研究では、生体神経細胞モデルとして代表的な **Hodgkin–Huxley（HH）モデル** を対象に、  
+その数値シミュレーションを高速化するため、**RNN（Recurrent Neural Network）** を用いた代理モデル（Surrogate Model）を構築する。
+
+HHモデルは高精度だが、微分方程式計算コストが高い。  
+そこで、入力電流と膜電位時系列の関係をRNNに学習させ、  
+**高速かつ高精度な近似モデル** を目指す。
+
+---
+
+# 2. 研究目的
+- HHモデルの理論理解
+- HHモデルのPython実装
+- 教師データ生成
+- RNN（SimpleRNN / LSTM / GRU）による代理モデル構築
+- 精度比較（HH vs RNN）
+- 計算速度比較
+
+---
+
+# 3. 背景
+## Hodgkin–Huxleyモデル
+- 神経細胞膜電位変化を再現する微分方程式モデル
+- Naチャネル・Kチャネルの動態を含む
+- 生理学的解釈性が高い
+- 計算負荷が高い
+
+## RNN
+- 時系列データ処理に強い
+- 過去状態を保持可能
+- 動的システム近似に有効
+
+---
+
+# 4. 本研究の位置づけ
+## 参考
+- 棟近さん：SINDy による神経代理モデル  
+  → 解釈性重視
+
+## 本研究
+- RNNベース  
+  → 高速時系列予測重視
+
+---
+
+# 5. 技術スタック
+- Python
+- NumPy
+- SciPy
+- Matplotlib
+- PyTorch（推奨）
+- Jupyter Notebook / Google Colab
+
+---
+
+# 6. ディレクトリ構成
+```bash
+卒論_RNN_HH/
+│
+├── README.md
+├── TODO.md
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── notebooks/
+│   ├── 01_HH_basics.ipynb
+│   ├── 02_data_generation.ipynb
+│   ├── 03_RNN_train.ipynb
+│   └── 04_evaluation.ipynb
+│
+├── src/
+│   ├── hh_model.py
+│   ├── dataset.py
+│   ├── rnn_model.py
+│   └── evaluate.py
+│
+└── docs/
+    ├── papers/
+    └── figures/
