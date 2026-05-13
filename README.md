@@ -1,5 +1,6 @@
 # 卒業研究プロジェクト  
-## RNNを用いた神経細胞モデル（Hodgkin–Huxleyモデル）の代理モデル構築による高速シミュレーション
+## RNNNeuroSurrogate
+### RNNを用いた神経細胞モデル（Hodgkin–Huxleyモデル）の代理モデル構築による高速シミュレーション
 
 ---
 
